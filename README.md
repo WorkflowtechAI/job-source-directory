@@ -1,6 +1,6 @@
 # Job Source Directory
 
-**113 job boards, aggregators and contracting platforms.**
+**114 job boards, aggregators and contracting platforms.**
 
 Weighted toward information security, technology leadership, and customer-facing technical roles. The aggregator and remote sections are general.
 
@@ -51,6 +51,7 @@ There is a checker in this repo that respects all four: [`check-links.py`](check
 | [Workable search](https://jobs.workable.com/) | Cross-employer search over every Workable-hosted board. | Yes, `/api/v1/jobs` |
 | [Careerjet](https://www.careerjet.com/) | Aggregator. API exists but is for affiliates building job sites. | Affiliate-gated |
 | [Jooble](https://jooble.org/) | Aggregator. API key issued by manual approval only. | Manual approval |
+| [The Jobs API](https://api.thejobsapi.com/v1/demo/jobs?limit=3) | Job postings in the US, Canada, the UK, Australia and Germany. The shared sample of 500 US jobs refreshes daily. | Keyless sample, full search paid after a 14-day trial |
 | [TheirStack](https://theirstack.com/en/job-posting-api) | Job-posting data product rather than a board. | Paid |
 | [Fantastic.jobs](https://developer.fantastic.jobs) | Aggregates 54 ATS platforms. Redundant if you poll the ATS APIs yourself. | Paid, from $95/mo |
 
